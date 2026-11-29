@@ -1,0 +1,3 @@
+A resposta correta é a letra d.
+Sem variável para receber os valores trocados, não há mudança de valores. 
+As variáveis que atuam na função são destruídas após a conclusão da mesma.

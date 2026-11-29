@@ -1,0 +1,2 @@
+Resposta 15, letra C.
+É a soma dos números começando da canto superior direito.

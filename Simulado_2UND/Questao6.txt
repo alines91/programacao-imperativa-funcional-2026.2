@@ -1,0 +1,5 @@
+LETRA A
+
+A função f é recursiva: se n <= 1, ela retorna 1 (caso base); caso contrário, retorna n + f(n - 1), ou seja, soma n com o resultado da própria função para o número anterior.
+
+Assim, a chamada f(4) gera as chamadas f(3), f(2) e f(1), até chegar ao caso base. 

@@ -1,0 +1,5 @@
+letra b) 9 PROVA2026.
+
+Inicialmente, o vetor s armazena a string "PROVA", seguida do terminador nulo '\0', que marca o fim do texto. A função strcat(s, "2026") concatena a string "2026" ao final de s: ela localiza o '\0' de s, escreve os caracteres de "2026" a partir dessa posição e insere um novo '\0' no final. Assim, s passa a conter "PROVA2026". Como o vetor tem 20 posições e a nova string ocupa 10 (9 caracteres + '\0'), não há estouro de memória.
+
+Em seguida, a função strlen(s) retorna o comprimento da string, contando os caracteres até o terminador nulo, sem incluí-lo: são 5 letras de "PROVA" + 4 dígitos de "2026" = 9. Portanto, o printf exibe 9 PROVA2026.
